@@ -1,0 +1,17 @@
+body {
+  background-color: rgb(255, 105, 180);
+  margin: 0;
+  height: 100vh;
+  overflow: hidden; /* no scrollbars */
+}
+
+#clock {
+  -webkit-app-region: drag; /* makes this element draggable */
+  cursor: grab;
+}
+
+h1 {
+  color: rgb(225, 222, 225);
+  margin-top: 20px;
+  text-align: center;
+}
